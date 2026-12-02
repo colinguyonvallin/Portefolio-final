@@ -4,9 +4,9 @@ function generateFooter() {
     if (footerElement) {
         const year = new Date().getFullYear();
         footerElement.innerHTML = `
-            <p>&copy; ${year} Mon Portfolio - Colin Guyon Vallin</p>
+            <p>&copy; ${year} Colin Guyon-Vallin</p>
             <p style="font-size: 0.8em; margin-top: 5px; opacity: 0.8;">
-                BTS SIO - Parcours SISR | Licence Informatique
+                Systèmes, réseaux &amp; cybersécurité
             </p>
         `;
     }

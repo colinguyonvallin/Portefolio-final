@@ -4,82 +4,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Colin Guyon-Vallin | Infrastructure & Cybersécurité</title>
-    <link rel="stylesheet" href="styles/styles.css"> 
+    <meta name="description" content="Portfolio de Colin Guyon-Vallin : projets, expériences et compétences en systèmes, réseaux et cybersécurité.">
+    <meta name="theme-color" content="#14211f">
+    <title>Colin Guyon-Vallin | Systèmes, réseaux & cybersécurité</title>
+    <link rel="stylesheet" href="./styles/styles.css">
 </head>
 
 <body>
-<header>
-    <nav class="nav">
-        <ul>
-            <li><a href="./">Accueil</a></li>
-            <li><a href="./a-propos/">A propos de moi</a></li>
-            <li><a href="./cv/">CV</a></li>
-            <li><a href="./competences/">Compétences & Certifications</a></li>
-            <li><a href="./projets/">Projets</a></li>
-            <li><a href="./veille/">Veille Technologique</a></li>
-            <li><a href="./experiences/">Stages & Expériences</a></li>
-            <li><a href="./passions/">Passions</a></li>
-        </ul>
-    </nav>
-</header>
+    <header>
+        <nav class="nav" aria-label="Navigation principale">
+            <a class="brand" href="./" aria-label="Colin Guyon-Vallin, accueil">CGV<span>.</span></a>
+            <ul>
+                <li><a href="./" aria-current="page">Accueil</a></li>
+                <li><a href="./a-propos/">À propos</a></li>
+                <li><a href="./cv/">CV</a></li>
+                <li><a href="./competences/">Compétences</a></li>
+                <li><a href="./projets/">Projets</a></li>
+                <li><a href="./veille/">Veille</a></li>
+                <li><a href="./experiences/">Expériences</a></li>
+                <li><a href="./passions/">Passions</a></li>
+            </ul>
+        </nav>
+    </header>
+
     <main class="main-accueil">
-        
         <section class="hero-section">
             <div class="hero-content">
-                <h1 class="hero-title">COLIN GUYON-VALLIN</h1>
-                <p class="hero-subtitle">Étudiant en Licence informatiques à Dole
- | Infrastructure & Cybersécurité</p>
-                
+                <h1 class="hero-title">COLIN<br><span class="hero-highlight">GUYON-VALLIN</span></h1>
+                <p class="hero-subtitle">Systèmes, réseaux &amp; cybersécurité</p>
                 <hr class="divider-hero">
-                
                 <p class="hero-message">
-                   Administration Système, Sécurité Réseau et Dépannage. Transformer les infrastructures et apporter une solution concrète à chaque problème technique.
+                    J’aime comprendre comment les infrastructures fonctionnent, les rendre fiables et trouver des solutions concrètes aux problèmes techniques.
                 </p>
-
                 <div class="hero-actions">
-                    <a href="./cv/CV_Colin_Guyon_Vallin.pdf" download class="btn-primary">TÉLÉCHARGER MON CV 📄</a>
-                    <a href="/Projets/projets.html" class="btn-secondary">VOIR MES PROJETS ➔</a>
+                    <a href="./projets/" class="btn-primary">Explorer mes projets</a>
+                    <a href="./cv/" class="btn-secondary">Découvrir mon parcours</a>
                 </div>
             </div>
         </section>
 
         <section class="key-facts-section">
-            <h2 class="section-title">Mon Profil</h2>
+            <h2 class="section-title">Un profil entre terrain et infrastructure</h2>
             <div class="fact-cards-grid">
-                
-                <div class="fact-card">
-                    <h3>33 Semaines de Stage</h3>
-                    <p>Expérience pratique solide en maintenance et support utilisateur (Conseil Régional, Fondation Pluriel).</p>
+                <article class="fact-card">
+                    <h3>Expérience terrain</h3>
+                    <p>Des stages en support, maintenance et administration au sein d’organisations variées.</p>
+                </article>
+                <article class="fact-card">
+                    <h3>Systèmes &amp; réseaux</h3>
+                    <p>Administration Windows et Linux, services réseau, virtualisation et déploiement.</p>
+                </article>
+                <article class="fact-card">
+                    <h3>Sécurité</h3>
+                    <p>Certifications ANSSI et CNIL, avec un intérêt particulier pour la sécurité des infrastructures.</p>
+                </article>
+                <article class="fact-card">
+                    <h3>Curiosité active</h3>
+                    <p>Une veille sur l’intelligence artificielle et ses usages dans le domaine de la cybersécurité.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="home-work-section">
+            <div class="home-work-heading">
+                <div>
+                    <p class="eyebrow">SÉLECTION</p>
+                    <h2>Quelques projets</h2>
                 </div>
-                
-                <div class="fact-card">
-                    <h3>Bac Pro Mention Bien</h3>
-                    <p>Systèmes Numériques Option RISC (Réseaux Informatiques et Systèmes Communicants).</p>
-                </div>
-                
-                <div class="fact-card">
-                    <h3>Certifié Sécurité</h3>
-                    <p>Titulaire des certifications MOOC ANSSI et MOOC CNIL (RGPD) avec des scores excellents.</p>
-                </div>
-                
-                <div class="fact-card">
-                    <h3>Veille Technologique Active</h3>
-                    <p>Spécialisation sur l'intégration de l'Intelligence Artificielle dans la Cybersécurité.</p>
-                </div>
+                <a class="text-link" href="./projets/">Tous les projets</a>
+            </div>
+            <div class="home-work-grid">
+                <a class="home-work-card" href="./projets/">
+                    <img src="./images/portfolio-preview.png" alt="Aperçu de la nouvelle refonte graphique du portfolio">
+                    <h3>Mon Portfolio Web</h3>
+                    <p class="short-desc">Développement complet de mon site vitrine en HTML/CSS/JS.</p>
+                </a>
+                <a class="home-work-card" href="./projets/">
+                    <img src="./images/schema-vrrp.jpg" alt="Architecture réseau VRRP">
+                    <h3>Infrastructure Réseau &amp; Cybersécurité</h3>
+                    <p class="short-desc">Mise en place d'un cœur de réseau redondant (VRRP) et sécurisation périmétrique multicouche avec OPNsense et IDS/IPS.</p>
+                </a>
             </div>
         </section>
 
         <section class="contact-preview">
-            <p>Vous pouvez me contacter à l'adresse mail : <a href="mailto:colinguyonvallin@gmail.com">colinguyonvallin@gmail.com</a></p>
+            <p>Un projet ou une question ? <a href="mailto:colinguyonvallin@gmail.com">Échangeons par e-mail</a></p>
         </section>
     </main>
 
-    <footer>
-
-
-    </footer>
-    <script src="../scripts/footer.js"></script>
+    <footer></footer>
+    <script src="./scripts/footer.js"></script>
 </body>
 
 </html>
